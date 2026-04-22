@@ -52,3 +52,29 @@ height: 2rem;
   /* que se expanda automaticamnet = espacio restante */
   flex: 1;
 }
+
+.formulario {
+  display: flex;              /* Activa Flexbox */
+  
+  flex-wrap: wrap;            /* Permite que los inputs bajen de línea */
+  
+  gap: 1rem;                  /* Espacio entre campos */
+  
+  border: 0.1rem solid black; /* Solo visual */
+  
+  padding: 1rem;
+}
+
+/* Inputs y textarea */
+.formulario input,
+.formulario textarea {
+  flex: 1 1 10rem;            /* 
+                                1 → crece
+                                1 → se achica
+                                10rem → tamaño base mínimo
+                              */
+  
+  padding: 0.5rem;            /* Espacio interno */
+  
+  border: 0.1rem solid gray;
+}
