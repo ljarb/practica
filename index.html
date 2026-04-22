@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ejercicios de Flexbox</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="page-header">
+      <h1>Ejercicios de CSS Flexbox</h1>
+      <p>Ejercicios progresivos: básico, intermedio y avanzado</p>
+    </header>
+
+    <main class="main">
+      <h2>Nivel básico</h2>
+
+      <section class="ejercicio">
+        <h3>01. Centrar un elemento</h3>
+        <p>Centra una caja horizontal y verticalmente.</p>
+        <div class="centrar">
+          <div class="item">Caja</div>
+        </div>
+      </section>
+
+      <section>
+        <h3>02. Fila horizontal</h3>
+        <p>Muestra tres cajas una al lado de la otra.</p>
+        <div class=" fila">
+          <div>A</div>
+          <div>B</div>
+          <div>C</div>
+        </div>
+      </section>
+
+      <section>
+        <h3>03. Separar elementos con space-between</h3>
+        <p>Ubica un elemento a la izquierda y otro a la derecha.</p>
+        <div class="separacion">
+          <div>Logo</div>
+          <div>Menú</div>
+        </div>
+      </section>
+
+      <section>
+        <h3>04. Dirección en columna</h3>
+        <p>Apila los elementos de arriba hacia abajo.</p>
+        <div class="columna">
+          <div>Título</div>
+          <div>Texto</div>
+          <div>Botón</div>
+        </div>
+      </section>
+
+      <h2>Nivel intermedio</h2>
+
+      <section>
+        <h3>05. Elementos del mismo tamaño</h3>
+        <p>Las tres cajas ocupan el mismo espacio usando flex: 1.</p>
+        <div class="iguales">
+          <div>1</div>
+          <div>2</div>
+          <div>3</div>
+        </div>
+      </section>
+
+      <section>
+        <h3>06. Salto de línea con flex-wrap</h3>
+        <p>Las cajas bajan a otra fila cuando no hay espacio suficiente.</p>
+        <div class="wrap">
+          <div>Caja 1</div>
+          <div>Caja 2</div>
+          <div>Caja 3</div>
+          <div>Caja 4</div>
+        </div>
+      </section>
+
+      <section>
+        <h3>07. Layout con sidebar</h3>
+        <p>Una columna fija y otra que ocupa el espacio restante.</p>
+        <div class="layout">
+          <aside>Sidebar</aside>
+          <section>
+            <h4>Contenido principal</h4>
+            <p>Esta sección ocupa el espacio restante.</p>
+          </section>
+        </div>
+      </section>
+
+      <section>
+        <h3>08. Formulario simple</h3>
+        <p>Organiza campos en filas y permite que bajen de línea.</p>
+        <form>
+          <input type="text" placeholder="Nombre" />
+          <input type="text" placeholder="Apellido" />
+          <input type="email" placeholder="Correo electrónico" />
+          <textarea rows="4" placeholder="Mensaje"></textarea>
+        </form>
+      </section>
+
+      <h2>Nivel avanzado</h2>
+
+      <section>
+        <h3>09. Holy Grail simplificado</h3>
+        <p>Header, cuerpo en fila y footer.</p>
+        <div>
+          <header>Header</header>
+          <div>
+            <nav>Nav</nav>
+            <main>Main</main>
+            <aside>Aside</aside>
+          </div>
+          <footer>Footer</footer>
+        </div>
+      </section>
+
+      <section>
+        <h3>10. Tarjetas con botón al fondo</h3>
+        <p>El botón queda abajo usando columna y margin-top: auto.</p>
+        <div>
+          <article>
+            <h4>Plan Básico</h4>
+            <p>Incluye funciones principales para comenzar.</p>
+            <button>Elegir</button>
+          </article>
+
+          <article>
+            <h4>Plan Pro</h4>
+            <p>
+              Incluye más funciones y una descripción un poco más larga para ver
+              cómo se comporta la tarjeta.
+            </p>
+            <button>Elegir</button>
+          </article>
+
+          <article>
+            <h4>Plan Premium</h4>
+            <p>Incluye soporte y herramientas adicionales.</p>
+            <button>Elegir</button>
+          </article>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
